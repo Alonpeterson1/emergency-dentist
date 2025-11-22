@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Osmin Denture Clinic - Premier dental services in North York including dental implants, extractions, and emergency care">
+    <title>Osmin Denture Clinic | Dental Implants & Emergency Dentist in North York</title>
+    <style>
+        :root {
+            --primary: #000000;  /* Light blue */
+            --secondary: #fed94c; /* Yellow */
+            --accent: #ffffff;   /* White accent */
+            --light: #f8f9fa;
+            --dark: #333333;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            margin: 0;
+            padding: 0;
+            background-color: #ffffff;
+        }
+        header {
+            background: var(--primary);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-weight: 700;
+            font-size: 1.5rem;
+            color: var(--text-light);
+        }
+        .logo span {
+            color: var(--secondary);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: var(--secondary);
+        }
+        .hero {
+            background: linear-gradient(rgba(3,169,244,0.8), rgba(3,169,244,0.8)), url('https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--text-light);
+            padding: 6rem 0;
+            text-align: center;
+        }
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--secondary);
+            color: var(--text-dark);
+            padding: 1rem 2rem;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 2rem;
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+        }
+        .btn:hover {
+            background: #f5ce3a;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(254,217,76,0.3);
+        }
+        section {
+            padding: 4rem 0;
+        }
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            position: relative;
+            color: var(--primary);
+        }
+        h2:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+        .about-img {
+            display: block;
+            width: 100%;
+            max-width: 1000px;
+            margin: 0 auto 3rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .service-card {
+            background: var(--light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            border-top: 4px solid var(--secondary);
+            text-align: center;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        .service-card i {
+            font-size: 2.5rem;
+            color: var(--secondary);
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .contact-block {
+            background: var(--light);
+            padding: 3rem;
+            border-radius: 8px;
+            margin: 2rem 0;
+        }
+        .contact-info {
+            margin: 1.5rem 0;
+            font-size: 1.1rem;
+        }
+        .contact-info p {
+            margin-bottom: 0.8rem;
+        }
+        .map {
+            height: 400px;
+            margin: 2rem 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        footer {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h3 {
+            color: var(--secondary);
+            margin-bottom: 1.5rem;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer-section p {
+            margin-bottom: 0.8rem;
+            opacity: 0.8;
+        }
+        .copyright {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            .header-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 1.5rem;
+                gap: 1rem;
+            }
+            .hero {
+                padding: 4rem 0;
+            }
+            .hero h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <div class="logo">Osmin <span>Denture</span></div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <h2>Quality Dental Care in North York</h2>
+            <p>Comprehensive dental services including implants, extractions, and emergency care with a personal touch</p>
+            <a href="tel:+14168585858" class="btn">Book an Appointment</a>
+        </div>
+    </section>
+
+    <section class="container">
+<h1>Emergency Dentist: Quick and Reliable Dental Care When You Need It Most</h1>
+
+<p>Dental emergencies can strike without warning, making it crucial to find a reliable <a href="https://www.osmindenture.com/emergency-dentist-toronto" target="_blank"><strong>emergency dentist</strong></a>. OSMI Denture provides fast and professional emergency dental services in Toronto, ensuring that patients receive immediate care for urgent dental issues such as severe toothaches, broken or chipped teeth, knocked-out teeth, lost fillings, and other dental traumas. Their expert team is dedicated to offering prompt treatment, pain relief, and comprehensive solutions to prevent long-term damage and preserve oral health.</p>
+        <img src="https://osmindenture.com/wp-content/uploads/2025/10/dentist-clinic-contact-page.webp" alt="Dental clinic" class="about-img">
+        <div style="text-align: center; max-width: 800px; margin: 0 auto 3rem;">
+<h2>Understanding Dental Emergencies</h2>
+
+<p>A dental emergency is any situation that requires immediate attention to prevent further damage, alleviate severe pain, or save a tooth. Common dental emergencies include:</p>
+
+<ul>
+  <li><strong>Severe Tooth Pain:</strong> Sharp, persistent, or throbbing tooth pain may indicate infection, decay, or trauma that requires urgent care.</li>
+  <li><strong>Chipped or Broken Teeth:</strong> Accidents, sports injuries, or biting hard objects can fracture teeth, affecting their function and appearance.</li>
+  <li><strong>Knocked-Out Teeth:</strong> Quick professional intervention can sometimes save a tooth if it is preserved properly before treatment.</li>
+  <li><strong>Lost Fillings or Crowns:</strong> Missing dental work exposes teeth to decay and sensitivity, making immediate repair necessary.</li>
+  <li><strong>Swelling and Infection:</strong> Swelling in the gums or face may signal a serious infection that requires urgent treatment to prevent systemic complications.</li>
+</ul>
+
+<h2>Services Provided by OSMI Denture</h2>
+
+<p>OSMI Denture offers comprehensive emergency dental services to address urgent oral health problems efficiently and comfortably:</p>
+
+<h3>Emergency Tooth Extractions</h3>
+<p>In situations where a tooth is severely damaged, decayed, or infected, emergency extractions may be necessary to relieve pain and prevent further complications. OSMI Denture performs extractions with precision and local anesthesia to ensure patient comfort.</p>
+
+<h3>Restorative Procedures</h3>
+<p>Broken, cracked, or lost fillings and crowns can be repaired immediately to protect the affected tooth. Emergency dentists provide temporary or permanent solutions, depending on the severity of the damage.</p>
+
+<h3>Treatment for Abscesses and Infections</h3>
+<p>Dental infections can spread rapidly, impacting overall health. Emergency dental care includes draining abscesses, prescribing antibiotics, and providing treatment to stop infection progression and prevent further health risks.</p>
+
+<h3>Trauma and Injury Management</h3>
+<p>Accidents that cause fractures or damage to teeth require immediate evaluation. Emergency dentists stabilize injuries, repair teeth with bonding, crowns, or other restorations, and recommend long-term solutions to restore function and appearance.</p>
+
+<h3>Pain Relief and Symptom Management</h3>
+<p>Severe pain from toothaches, oral injuries, or infection is addressed promptly. Emergency dentists provide effective pain management while developing a treatment plan to correct the underlying dental problem efficiently.</p>
+
+<h2>Benefits of Visiting an Emergency Dentist</h2>
+
+<p>Seeking professional care for dental emergencies offers several advantages:</p>
+
+<ul>
+  <li><strong>Immediate Relief:</strong> Pain and discomfort are alleviated quickly.</li>
+  <li><strong>Preservation of Teeth:</strong> Prompt care can save damaged or knocked-out teeth.</li>
+  <li><strong>Prevention of Complications:</strong> Early treatment reduces the risk of infections, swelling, and long-term dental issues.</li>
+  <li><strong>Accurate Diagnosis:</strong> Experienced dentists can determine the exact cause of the problem and provide effective solutions.</li>
+  <li><strong>Convenience:</strong> Emergency dental clinics offer rapid appointments and flexible scheduling during critical situations.</li>
+</ul>
+
+<h2>How to Handle a Dental Emergency Before Reaching the Clinic</h2>
+
+<p>While professional care is essential, immediate steps at home can help manage the situation until treatment is available:</p>
+
+<ul>
+  <li>Rinse your mouth with warm water to clean the affected area.</li>
+  <li>Apply a cold compress to reduce swelling and relieve pain.</li>
+  <li>Take over-the-counter pain medication according to instructions.</li>
+  <li>Keep any knocked-out teeth moist in milk or a dental solution for potential reimplantation.</li>
+  <li>Avoid chewing on the affected side to prevent further damage.</li>
+</ul>
+
+<h2>Choosing the Right Emergency Dentist</h2>
+
+<p>Finding a qualified emergency dentist ensures timely and effective care. Consider these factors:</p>
+
+<ul>
+  <li><strong>Experience:</strong> Look for a dentist skilled in handling urgent dental cases and trauma.</li>
+  <li><strong>Availability:</strong> Clinics with extended hours or 24/7 emergency services ensure immediate attention.</li>
+  <li><strong>Reputation:</strong> Positive reviews and testimonials indicate trustworthiness and quality care.</li>
+  <li><strong>Advanced Equipment:</strong> Access to modern dental technology allows accurate diagnosis and efficient treatment.</li>
+  <li><strong>Patient Comfort:</strong> A supportive and compassionate environment helps reduce anxiety during emergencies.</li>
+</ul>
+
+<h2>Preventing Dental Emergencies</h2>
+
+<p>While not all emergencies can be avoided, maintaining oral health reduces the likelihood of serious issues:</p>
+
+<ul>
+  <li>Brush and floss regularly to prevent cavities and gum disease.</li>
+  <li>Wear mouthguards during sports or high-risk activities to protect teeth from injury.</li>
+  <li>Attend regular dental check-ups for early detection of potential problems.</li>
+  <li>Avoid chewing hard objects, ice, or non-food items that may fracture teeth.</li>
+  <li>Maintain a balanced diet to strengthen teeth and gums.</li>
+</ul>
+
+<h2>Conclusion</h2>
+
+<p>Having access to a professional <strong>emergency dentist</strong> is essential for handling unexpected dental problems effectively. OSMI Denture provides fast, reliable, and compassionate emergency dental care in Toronto, including tooth extractions, restorative procedures, trauma management, infection treatment, and pain relief. Prompt professional intervention alleviates discomfort, prevents further damage, and preserves long-term oral health. By choosing an experienced emergency dental clinic, patients can manage urgent dental issues with confidence, knowing expert care is available when it matters most.</p>
+             </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <i class="fas fa-tooth"></i>
+                <h3>Dental Implants Toronto</h3>
+                <p>High-quality dental implant solutions to restore your smile and chewing function.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-teeth"></i>
+                <h3>Molar Extraction Cost</h3>
+                <p>Affordable and professional tooth extraction services with minimal discomfort.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-clinic-medical"></i>
+                <h3>Dental Clinic North York</h3>
+                <p>Full-service dental clinic offering comprehensive oral health services.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-search-location"></i>
+                <h3>Denturists Near Me</h3>
+                <p>Expert denture services including repairs, relines, and custom dentures.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-ambulance"></i>
+                <h3>Emergency Dentist</h3>
+                <p>Immediate care for dental emergencies to relieve pain and address urgent issues.</p>
+            </div>
+            <div class="service-card">
+                <i class="fas fa-tooth"></i>
+                <h3>Emergency Dentist North York</h3>
+                <p>Same-day emergency dental services available for patients in North York.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+        <div class="contact-block">
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 2rem; color: var(--text-dark);">We're here to help with all your dental needs. Contact us today to schedule an appointment.</p>
+            <div class="contact-info" style="text-align: center;">
+                <p><strong>Phone:</strong> (416) 858-5858</p>
+                <p><strong>Email:</strong> info@osmindenture.com</p>
+                <p><strong>Address:</strong> 2550 Victoria Park Ave #108, Toronto, ON M1T 1A1, Canada</p>
+            </div>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="tel:+14168585858" class="btn">Call Now</a>
+            </div>
+        </div>
+        <div class="map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2881.764321936831!2d-79.44190022525858!3d43.75699064571393!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x882b3277b25f36f1%3A0x9331525d7807a552!2sOSMIN%20DENTURE%20CLINIC%20%26%20PREMIER%20DENTAL%20HEALTH%20CENTER!5e0!3m2!1sen!2s!4v1735372948228!5m2!1sen!2s" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>About Our Clinic</h3>
+                    <p>Providing exceptional dental care with mobile services available for homebound patients.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <p>Dental Implants</p>
+                    <p>Emergency Dentistry</p>
+                    <p>Denture Services</p>
+                    <p>Tooth Extractions</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Contact</h3>
+                    <p>(416) 858-5858</p>
+                    <p>info@osmindenture.com</p>
+                    <p>2550 Victoria Park Ave #108</p>
+                    <p>Toronto, ON</p>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 Osmin Denture Clinic & Premier Dental Health Center. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
